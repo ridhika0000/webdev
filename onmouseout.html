@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    div{
+        background-color:palevioletred;
+        height: 100px;
+        width:100px;
+        margin:20px;
+        border-radius: 50%;
+
+    }
+    .pink{
+        background-color: pink;
+        width: 200px;
+        height: 200px;
+       
+    }
+    *{
+        background-color: purple;
+    }
+   
+    </style>
+</head>
+
+<body>
+    <h1 >0</h1>
+    <h1>hi i m circle </h1>
+
+    <div class="pink" onmouseout="display()"></div>
+
+
+<!-- <button onclick="display()">click me</button> -->
+<button>click me</button>
+
+    <script>
+
+       console.log("hello");
+
+
+//        let heading= document.getElementsByTagName("div");
+//  let name= document.getElementsByTagName("h1");
+
+//        var i=0;
+//        function display(){
+//         console.log("hi");
+//         console.log("rbu");
+//         i++;
+//         console.log(i);
+//        name[0].innerHTML=i;
+//     //  heading[0].style.backgroundColor="pink";//rendering
+//     let div=document.querySelectorAll("div");
+//     div[0].classList.toggle("pink");
+
+
+
+       let btn=document.getElementsByTagName("button");
+       var i=0;
+    btn[0].addEventListener("click",(e)=>{
+        let div =document.getElementsByTagName("div")
+        div[0].classlist.toggle("green");
+
+        let heading =document.getElementsByTagName("h1");
+        i++;
+        heading[0].innerHTML=i;
+    })
+
+
+    </script>
+</body>
+</html>

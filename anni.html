@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style> 
+*{
+    background-color:palevioletred;
+}
+div {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  position: relative;
+  animation-name: example;
+  animation-duration: 4s;
+  border-radius: 100%;
+  animation-iteration-count: 5;
+  animation-direction: alternate-reverse;
+  animation-fill-mode: backwards;
+
+
+}
+
+@keyframes example {
+  0%   {background-color:red; left:0px; top:0px; }
+  25%  {background-color:yellow; left:200px; top:0px;}
+   50%  {background-color:blue; left:200px; top:200px;}
+  75%  {background-color:green; left:0px; top:300px;}
+  100% {background-color:rgb(12, 11, 11); left:0px; top:0px;}
+}
+</style>
+</head>
+<body>
+
+<h1>CSS Animation</h1>
+
+<div></div>
+
+
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API calls and DOM renedring js objects</title>
+    <style>
+        section{
+            border: 2px solid black;
+            height: 250px;
+            width: 250px;
+            background-color: beige;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 10px 10px rgb(142, 134, 134);
+        }
+    </style>
+</head>
+<body>
+    <h1>welcome to rbu </h1>
+    <section id="card">
+       <p>userID</p>
+       <p>ID</p>
+       <p>title</p>
+       <p>complete</p>
+    </section>
+
+    <script >
+        fetch("https://jsonplaceholder.typicode.com/todos/1")
+        .then((Response)=>
+    {
+        console.log(reponse);
+        return Response.json();
+
+    })
+    .then((data)=>
+{
+    console.log(data);
+    let para= document.getElementsByTagName("P");
+    para[0].innerHTML=data.userId;
+    para[1].innerHTML=data.ID;
+    para[2].innerHTML=data.title;
+    para[3].innerHTML=data.complete;
+
+})
+.catch((error)=>{
+    console.log("network problem")
+})
+    </script>
+</body>
+</html>
